@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "FAERS Cardio-Oncology (2015–2025): PS-only disproportionality + AI emerging signal detection"
+type: software
+authors:
+  - family-names: "İşleyen"
+    given-names: "Hasan Burak"
+    orcid: "https://orcid.org/0000-0002-4400-9715"
+  - family-names: "İşleyen"
+    given-names: "Zehra Sucuoğlu"
+    orcid: "https://orcid.org/0000-0002-0045-8009"
+year: 2026
+license: "MIT"
+repository-code: "https://github.com/xxxxxxxx/FAERS-CardioOncology-2015-2025"
