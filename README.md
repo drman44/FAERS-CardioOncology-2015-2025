@@ -26,7 +26,7 @@ python scripts/50_make_fig3_timeseries_iforest.py
 ```
 
 ## Code availability (manuscript text)
-See `docs/Code_Availability.txt` (replace xxxxxxx with your GitHub URL).
+See `docs/Code_Availability.txt` [(replace xxxxxxx with your GitHub URL)](https://github.com/drman44/FAERS-CardioOncology-2015-2025).
 
 ## License
 MIT.
